@@ -15,7 +15,7 @@ let package = Package(
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", exact: "13.6.4"),
         .package(url: "https://github.com/googleads/swift-package-manager-google-mobile-ads.git", exact: "13.11.0"),
         .package(url: "https://github.com/InMobi/InMobiSDK-Swift-Package.git", exact: "11.5.0"),
-        .package(url: "https://github.com/Yodo1Games/MAS-Swift-Package-Core.git", exact: "5.0.0-beta.5"),
+        .package(url: "https://github.com/Yodo1Games/MAS-Swift-Package-Core.git", exact: "5.0.0-beta.6"),
     ],
     targets: [
         // ==================== Yodo1MasMediationInMobi ====================
@@ -31,7 +31,7 @@ let package = Package(
         ),
         .binaryTarget(
             name: "Yodo1MasMediationInMobi",
-            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.5/iOS/Pre/spm/Yodo1MasMediationInMobi/Yodo1MasMediationInMobi-5.0.0-beta.5.zip",
+            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.6/iOS/Pre/spm/Yodo1MasMediationInMobi/Yodo1MasMediationInMobi-5.0.0-beta.6.zip",
             checksum: "861e884adaed9ca616abdad5007fa95f5683501b8a68d68181fd016f6ad6140f"
         ),
         // ==================== Yodo1MasMediationInMobi-AppLovinMediationInMobiAdapter ====================
@@ -46,7 +46,7 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AppLovinMediationInMobiAdapter",
-            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.5/iOS/Pre/spm/Yodo1MasMediationInMobi/AppLovinMediationInMobiAdapter-5.0.0-beta.5.zip",
+            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.6/iOS/Pre/spm/Yodo1MasMediationInMobi/AppLovinMediationInMobiAdapter-5.0.0-beta.6.zip",
             checksum: "e321f665e54e7d5c3bad6ad9f5fbbbe4c23a37d5e4181160cd0e13b07aee1934"
         ),
         // ==================== Yodo1MasMediationInMobi-InMobiAdapter ====================
@@ -61,7 +61,7 @@ let package = Package(
         ),
         .binaryTarget(
             name: "InMobiAdapter",
-            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.5/iOS/Pre/spm/Yodo1MasMediationInMobi/InMobiAdapter-5.0.0-beta.5.zip",
+            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.6/iOS/Pre/spm/Yodo1MasMediationInMobi/InMobiAdapter-5.0.0-beta.6.zip",
             checksum: "49decbdb1f6dbbc5fd78e137487f63a1708004cbc8604db6d7f73dde8dfb10f3"
         ),
     ]
